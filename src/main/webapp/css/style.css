@@ -1,0 +1,5 @@
+body { background: #f8f9fa; }
+.hero-section { background: linear-gradient(135deg, #dc3545, #b02a37); padding: 60px 0; color: white; }
+.stat-card { transition: 0.3s; }
+.stat-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.blood-group-card { border-left: 4px solid #dc3545; }
